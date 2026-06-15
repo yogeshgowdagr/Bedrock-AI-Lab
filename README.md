@@ -2,6 +2,8 @@
 
 A personal AI research lab powered by AWS Bedrock. Features chat, document analysis, research capabilities, and detailed token/cost tracking.
 
+![alt text](image.png)
+
 ## Features
 
 ✨ **Multi-Modal AI Capabilities**
