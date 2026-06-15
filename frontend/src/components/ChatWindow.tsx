@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from "react";
 import { useStore } from "../store";
 import { chatAPI } from "../api";
 import { ModelSelector } from "./ModelSelector";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import "./ChatWindow.css";
 
 export const ChatWindow: React.FC = () => {
@@ -87,7 +89,13 @@ export const ChatWindow: React.FC = () => {
         ) : (
           messages.map((msg) => (
             <div key={msg.id} className={`message ${msg.role}`}>
-              <div className="message-content">{msg.content}</div>
+              <div className="message-content">
+                {msg.role === "assistant" ? (
+                  <ReactMarkdown remarkPlugins={[remarkGfm]}>{msg.content}</ReactMarkdown>
+                ) : (
+                  msg.content
+                )}
+              </div>
               {msg.role === "assistant" && (
                 <div className="message-meta">
                   <span>📊 {msg.total_tokens} tokens</span>
