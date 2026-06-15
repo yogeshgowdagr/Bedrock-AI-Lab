@@ -55,5 +55,8 @@ docker-compose.*.yml
 # Misc
 *.log
 
+# Copilot instructions
+.github/copilot-instructions.md
+
 # Frontend Vite environment overrides
 .vite
