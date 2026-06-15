@@ -1,0 +1,143 @@
+.sidebar {
+  width: 280px;
+  height: 100vh;
+  background: #0a0a1a;
+  color: #e0e0e0;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #0f3460;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  margin: 0 0 20px 0;
+  font-size: 22px;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.btn-new-session {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #0066cc, #0052a3);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.btn-new-session:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+}
+
+.model-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.model-selection label {
+  font-size: 11px;
+  color: #8892b0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.model-selection select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #0f3460;
+  background: #1a1a2e;
+  color: #ccd6f6;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.model-selection select:focus {
+  outline: none;
+  border-color: #4fc3f7;
+}
+
+.sessions-list h3,
+.token-stats h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8892b0;
+  margin: 20px 0 10px 0;
+  font-weight: 600;
+}
+
+.session-item {
+  padding: 12px;
+  margin-bottom: 6px;
+  background: #1a1a2e;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.session-item:hover {
+  background: #16213e;
+  border-color: #0f3460;
+}
+
+.session-item.active {
+  background: linear-gradient(135deg, #0066cc, #0052a3);
+  border-color: transparent;
+}
+
+.session-name {
+  font-weight: 500;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.session-meta {
+  font-size: 11px;
+  color: #8892b0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.session-item.active .session-meta {
+  color: rgba(255,255,255,0.7);
+}
+
+.token-stats {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #0f3460;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.stat span {
+  color: #8892b0;
+}
+
+.stat strong {
+  color: #4fc3f7;
+  font-weight: 600;
+}
+
+.empty-state {
+  color: #555;
+  font-size: 13px;
+  margin: 10px 0;
+}
